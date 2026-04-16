@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Ля Мессенджер",
+    "slug": "lya-messenger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.lya.messenger",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Для анонимного общения с друзьями в школе без интернета",
+        "NSBluetoothPeripheralUsageDescription": "Bluetooth нужен чтобы находить людей рядом"
+      }
+    },
+    "android": {
+      "package": "com.lya.messenger",
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.BLUETOOTH_ADVERTISE",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_SCAN"
+      ]
+    }
+  }
+}
